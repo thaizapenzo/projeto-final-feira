@@ -1,0 +1,19 @@
+# Dependências (se usar Node.js)
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pastas e arquivos temporários de editores/IDEs (VS Code / Visual Studio)
+.vscode/
+.vs/
+*.log
+
+# Dependências (apenas se você instalar algo com npm / Node)
+node_modules/
+dist/
+build/
+
+# Variáveis de ambiente / chaves (se houver)
+.env
+.env.local
