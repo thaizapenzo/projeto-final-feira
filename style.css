@@ -1,0 +1,242 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --roxo: #c800ff;
+  --laranja: #ff8a24;
+  --vermelho: #f23b3b;
+  --verde-escuro: #27382c;
+  --creme: #fbf7ee;
+  --pessego: #ffe8d6;
+  --cinza: #6b6b6b;
+  --linha: #dcd8cd;
+}
+
+body {
+  font-family: "DM Sans", Arial, sans-serif;
+  background: var(--creme);
+  color: var(--verde-escuro);}
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+
+.container { width: 1200px; margin: 0 auto; }
+
+
+.aviso {
+  background: var(--roxo);
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+  padding: 10px 0;
+}
+
+
+.cabecalho { border-bottom: 1px solid var(--linha); }
+.cabecalho .container {
+  display: flex;
+  align-items: center;
+  padding: 18px 0 14px;
+}
+
+.logo {
+  font-family: "Archivo Narrow", "Arial Narrow", Impact, sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  width: 280px;
+}  
+
+/* truque pra deixar a logo com uma letra cada cor  */
+.logo .linha1 { display: block; font-size: 24px; color: #3d8bd9; letter-spacing: 1px; }
+.logo .linha2 { display: block; font-size: 44px; letter-spacing: 1px; }
+.logo .linha2 span:nth-child(1) { color: #ff8a24; }
+.logo .linha2 span:nth-child(2) { color: #f23b5c; }
+.logo .linha2 span:nth-child(3) { color: #ffc400; }
+.logo .linha2 span:nth-child(4) { color: #ff8a24; }
+.logo .linha2 span:nth-child(5) { color: #c800ff; }
+.logo .linha2 span:nth-child(6) { color: #1fb36b; }
+.logo .linha2 span:nth-child(7) { color: #00b8b0; }
+.logo .linha2 span:nth-child(8) { color: #00b8b0; }
+
+.menu { display: flex; 
+  flex: 1;
+   justify-content: space-between; 
+   padding: 0 70px 0 80px; }
+.menu a { font-size: 24px; padding: 6px 0; }
+.menu a:hover { color: var(--roxo); }
+.menu a.ativo { color: var(--roxo); }
+
+
+.subtitulo {
+  text-align: center;
+  color: var(--laranja);
+  font-weight: 700
+;
+  font-size: 15px;
+  text-transform: uppercase;
+  padding: 22px 0 28px;
+}
+
+
+.destaque .container {
+  display: flex;
+  
+  align-items: flex-start;
+  padding-bottom: 60px;
+}
+.destaque h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 1.10;
+  margin-bottom: 40px;
+}
+.destaque p { color: var(--cinza);
+   font-size: 18px;
+    line-height: 1.5; 
+    
+    
+    margin-bottom: 36px; }
+.destaque img { width: 640px; 
+  height: 350px;
+   object-fit: cover; }
+
+.botao-roxo {
+  display: inline-block;
+  background: var(--roxo);
+  color: #fff;
+  font-size: 20px;
+  padding: 12px 36px;
+  border-radius: 5px;
+}
+.botao-roxo:hover { background: #9206b8; }
+
+/* pra cada item ficar separado um do outro */
+.feira-index { background: var(--pessego); padding: 50px 0; }
+.feira-index .container { display: flex; gap: 40px; }
+.feira-index .titulo { width: 310px; }
+.feira-index h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 32px; margin-bottom: 14px; }
+.feira-index .item { flex: 1; }
+.feira-index h3 {font-weight: 400; font-size: 20px; margin-bottom: 10px; }
+.feira-index p { color: var(--cinza); font-size: 15px; line-height: 1.5; }
+
+
+.produtos-index { padding: 50px 0 60px; }
+.produtos-index h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 28px; margin-bottom: 24px; }
+
+.filtros { display: flex; gap: 14px; margin-bottom: 40px; }
+.filtros a {
+  border: 1px solid var(--linha);
+  border-radius: 30px;
+  padding: 10px 26px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.busca {
+  width: 100%;
+  background: #f1eee6;
+  border: 1px solid black;
+  border-radius:15px;
+  padding: 18px 20px;
+  font-size: 15px;
+
+  margin-bottom: 60px;
+}
+
+/* separei itens em colunas pra facilitar na reutilização */
+.produtos { display: grid;
+   grid-template-columns: repeat(4, 1fr);
+    gap: 60px 30px; }
+.produto .foto { height: 220px;
+   display: flex; 
+   justify-content: center;
+    margin-bottom: 18px; }
+.produto .foto img { height: 100%;
+   width: 220px; 
+   object-fit: cover; }
+.produto h3 { font-weight: 400;
+   font-size: 24px;
+    margin-bottom: 8px; }
+.produto .barraca { 
+  font-size: 13px;
+   color: var(--cinza);
+   margin-bottom: 16px; }
+.produto .preco { font-size: 20px;
+   margin-bottom: 14px; }
+.produto .conhecer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--linha);
+  padding-top: 12px;
+  font-size: 13px;
+  color: var(--vermelho);
+}
+
+.ver-todos { text-align: right;
+   margin-top: 30px;
+    font-size: 14px;
+     color: var(--vermelho); }
+
+
+.expo .container { display: flex; }
+.expo img { width: 410px;
+   height: 310px;
+    object-fit: cover; }
+.expo .texto { padding: 50px 0 0 50px; }
+.expo h2 { font-family: "Fraunces", Georgia, serif; 
+  font-weight: 400;
+   font-size: 44px;
+   line-height: 1.25;
+    margin-bottom: 28px; }
+.expo p { color: var(--cinza); 
+  font-size: 16px;
+   margin-bottom: 30px; }
+.expo a { color: var(--vermelho);
+   font-weight: 700; 
+   font-size: 15px; }
+
+
+.expositores { border-top: 1px solid var(--linha); 
+  text-align: center;
+   padding: 30px 0 60px; }
+.expositores h2 { font-family: "Fraunces", Georgia, serif; 
+  font-weight: 700; 
+  font-size: 48px;
+   margin-bottom: 10px; }
+.expositores .subtitulo { font-size: 20px;
+  color: var(--cinza);
+   margin-bottom: 50px;
+  font-family:"DM Sans", Arial, sans-serif;
+text-transform: lowercase; }
+  /* icones dispostos em colunas */
+.lista-lojas { display: grid;
+   grid-template-columns: repeat(4, 1fr); 
+   gap: 50px 30px; }
+.loja img { width: 140px;
+   height: 140px; margin: 0 auto 16px;
+    border-radius: 50%; }
+.loja span { color: var(--cinza); 
+  
+font-size: 16px; }
+.seta { margin-top: 40px;
+   font-size: 32px; }
+
+
+
+.rodape { background: var(--roxo); 
+  padding: 28px 0; }
+.rodape .container { display: flex;
+   align-items: center;
+    justify-content: space-between; }
+.rodape p { color: #fff;
+   font-size: 13px;
+    width: 420px; 
+    line-height: 1.4; }
+.rodape a {
+  background: var(--creme);
+  width: 680px;
+  padding: 16px 14px;
+  font-size: 15px;
+}
+
